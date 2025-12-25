@@ -1,0 +1,90 @@
+.grid {
+    display: grid;
+    gap: var(--spacing-12);
+}
+
+@media (min-width: 768px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.columnHeader {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: var(--bg-dark);
+    margin-bottom: var(--spacing-8);
+    display: flex;
+    align-items: center;
+}
+
+.iconGrad {
+    margin-right: var(--spacing-3);
+    color: var(--primary);
+    height: 32px;
+    width: 32px;
+}
+
+.iconAward {
+    margin-right: var(--spacing-3);
+    color: #eab308;
+    /* yellow-500 */
+    height: 32px;
+    width: 32px;
+}
+
+.schoolCard {
+    padding: var(--spacing-8);
+    border-left: 4px solid var(--primary);
+}
+
+.schoolName {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--bg-dark);
+}
+
+.degree {
+    color: var(--primary);
+    font-weight: 500;
+    margin-top: var(--spacing-1);
+}
+
+.meta {
+    margin-top: var(--spacing-4);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-4);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.metaItem {
+    background-color: #f1f5f9;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+}
+
+.achievementsList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-4);
+}
+
+.achievementCard {
+    padding: var(--spacing-6);
+    display: flex;
+    align-items: flex-start;
+}
+
+.awardIconWrapper {
+    margin-right: var(--spacing-4);
+    margin-top: var(--spacing-1);
+    color: #eab308;
+    /* yellow-500 */
+}
+
+.achievementText {
+    font-weight: 500;
+    color: var(--text-main);
+}

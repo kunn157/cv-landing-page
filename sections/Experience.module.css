@@ -1,0 +1,202 @@
+.experienceWrapper {
+    background-color: var(--bg-page);
+    /* Deep navy base */
+}
+
+.header {
+    text-align: center;
+    margin-bottom: var(--spacing-12);
+}
+
+.subHeading {
+    color: var(--primary);
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.1em;
+    font-weight: 600;
+    margin-bottom: var(--spacing-2);
+    display: block;
+}
+
+.heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+/* Timeline Container */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* The vertical line */
+.timeline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    /* Mobile alignment */
+    width: 2px;
+    background: #1e293b;
+    /* Slate-800 */
+}
+
+@media (min-width: 768px) {
+    .timeline::before {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+.timelineItem {
+    position: relative;
+    margin-bottom: var(--spacing-12);
+    width: 100%;
+}
+
+.dot {
+    position: absolute;
+    left: 20px;
+    /* Mobile alignment */
+    top: 0;
+    width: 16px;
+    height: 16px;
+    background: var(--bg-page);
+    border: 4px solid var(--secondary);
+    border-radius: 50%;
+    transform: translateX(-50%);
+    /* Center on the line */
+    z-index: 10;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.2);
+    /* Glow halo */
+}
+
+@media (min-width: 768px) {
+    .dot {
+        left: 50%;
+    }
+}
+
+/* Card Positioning */
+.cardWrapper {
+    position: relative;
+    width: 100%;
+    padding-left: 50px;
+    /* Space for line on mobile */
+}
+
+@media (min-width: 768px) {
+    .cardWrapper {
+        width: 45%;
+        padding-left: 0;
+        margin-left: auto;
+        /* Default to right side */
+    }
+
+    /* Alternating Sides */
+    .timelineItem:nth-child(even) .cardWrapper {
+        margin-left: 0;
+        margin-right: auto;
+        text-align: right;
+    }
+
+    /* Reset alignment inside card for strict readability if preferred, 
+     but "text-align: right" creates a nice symmetrical look for the timeline headers 
+  */
+}
+
+.card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-6);
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.card:hover {
+    border-color: var(--primary);
+    box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+    transform: translateY(-2px);
+}
+
+.roleTitle {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-main);
+    /* Changed to white for better contrast with sub-sections */
+    margin-bottom: var(--spacing-1);
+}
+
+.companyRow {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-2);
+    color: var(--secondary);
+    /* Highlight company/role meta */
+    font-weight: 600;
+    margin-bottom: var(--spacing-6);
+    font-size: 1rem;
+}
+
+@media (min-width: 768px) {
+    .timelineItem:nth-child(even) .companyRow {
+        justify-content: flex-end;
+    }
+}
+
+.period {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: normal;
+}
+
+/* Sub-Projects Styling */
+.projectBlock {
+    margin-bottom: var(--spacing-6);
+    border-left: 2px solid var(--border-light);
+    padding-left: var(--spacing-4);
+    text-align: left;
+    /* Always align text left inside the card for readability */
+}
+
+.projectHeader {
+    margin-bottom: var(--spacing-2);
+}
+
+.projectTitle {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 2px;
+}
+
+.projectMeta {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: var(--spacing-2);
+}
+
+.projectDetails {
+    list-style-type: disc;
+    padding-left: var(--spacing-4);
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.projectDetails li {
+    margin-bottom: 4px;
+}
+
+.techTags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-2);
+    margin-bottom: var(--spacing-4);
+    /* Moved up */
+}

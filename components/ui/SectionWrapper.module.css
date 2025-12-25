@@ -1,0 +1,40 @@
+.section {
+    width: 100%;
+}
+
+.light {
+    background-color: var(--bg-page);
+    color: var(--text-main);
+}
+
+.dark {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+}
+
+.white {
+    background-color: var(--bg-white);
+    color: var(--text-main);
+}
+
+.container {
+    /* Reuse global container utility logic via composition or duplication 
+     Since we use global css, we can just use the class inside proper HTML or keep logic here.
+     Here we just mirror the container behavior for explicit module usage.
+  */
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-4);
+}
+
+@media (min-width: 640px) {
+    .container {
+        padding: 0 var(--spacing-6);
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        padding: 0 var(--spacing-8);
+    }
+}

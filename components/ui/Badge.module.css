@@ -1,0 +1,36 @@
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.875rem;
+    /* text-sm */
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.default {
+    background-color: #dbeafe;
+    /* blue-100 */
+    color: #1d4ed8;
+    /* blue-700 */
+}
+
+.outline {
+    background-color: transparent;
+    border-color: var(--border-light);
+    color: var(--text-secondary);
+}
+
+.secondary {
+    background-color: #f1f5f9;
+    /* slate-100 */
+    color: var(--text-secondary);
+}
+
+.accent {
+    background-color: #e0e7ff;
+    /* indigo-100 */
+    color: #4338ca;
+    /* indigo-700 */
+}
